@@ -1,5 +1,37 @@
 # Changelog — filter rules
 
+## 2026-12-06 23:20 — Durlești added to white-variant allowed zones (R-WHITE-LOC-DURLESTI)
+
+**Owner rule change 2026-12-06 23:20 Europe/Chisinau (from Andrew):** «Дурдешты должны попадать обнови сетки также».
+
+### R-WHITE-LOC-DURLESTI: Durlești allowed for white variant only
+- **R-WHITE-LOC:** Durlești added to the allowed white-variant location list (new sub-rule **R-WHITE-LOC-DURLESTI**).
+- Non-white Durlești listings stay excluded (**R-EXCL-SUBURB**). Other suburbs (Codru, Stăuceni, Ialoveni, Sîngera, etc.) remain excluded with no exception.
+- All other R-WHITE conditions unchanged: asking €80–135k, ≤€2,286/m², area ≥50 m², floors 1–10, commissioned or evidence of commissioning by ~31.01.2027 (known later date → **FAIL**); blacklist; built ≥2000.
+- A developer «sdan» / «сдан» claim without registry evidence → **MAYBE** with required check «проверить приёмку в реестре ИНСТ inst.gov.md / выписку ASP».
+- House numbers in Durlești ads are unreliable — verify the building from the listing text and the developer, not from the house number alone.
+- Rank Durlești white-variant listings after centre/lake.
+- Search net updated: also search Durlești (keep white variant only). Filter-summary wording now includes «+ Дурлешты (только белый вариант)».
+
+### Reference INST-accepted Durlești buildings (not exclusive)
+- Colina Verde, Regina Elizabeta 2 & 4 (act 7200/25, 11.12.2025)
+- Prime Construct, Cartușa 95/4 (act 4568/24, 30.08.2024)
+- Garantcons, Cartușa 95/2 (act 4515/26, 02.07.2026)
+- Estate Invest, Atelierilor 14 (act 6427/26, 11.09.2026)
+- Milanin, Nicolae Dimo 24/2 (03.04.2024)
+- CCL 138, Testemițanu 61/C (act 2364/26, 10.04.2026)
+
+### Files updated
+- FILTERS.md: "Last updated" 2026-12-06 23:20; R-WHITE-LOC + R-WHITE-LOC-DURLESTI; R-EXCL-SUBURB (non-white only for Durlești); R-LOC suburbs line; §10 search net; MAYBE example; one-line filter summary; Russian summary
+- AGENTS.md: R-WHITE summary and morning-run one-liner
+- templates/listing-check.md: R-WHITE, R-EXCL-SUBURB, R-LOC, CET-1/Durlești note
+- .cursor/rules/real-estate-filters.mdc: condensed R-WHITE / R-EXCL-SUBURB / R-LOC / Telegram one-liner
+- CHANGELOG.md: this entry
+
+### All other criteria unchanged
+Price band €80–135k, ≤€2,286/m², white new-stock / floors 1–10 / ≥50 m² rules (apart from the Durlești location exception), ≥55 m² (non-white), year ≥2000 AND commissioned, floor ≥2 (non-white), blacklisted streets/areas/buildings, Alba Iulia MAYBE-only, quotas — all unchanged.
+
+
 ## 2026-11-28 16:49 — asking-price cap €135k for all listings; str. Calea Moșilor blacklisted
 
 **Owner rule changes 2026-11-28 Europe/Chisinau (from Andrew).** Two same-day changes: at 16:45 the asking-price ceiling was lowered to €135,000 for every listing; at 16:49 the whole of str. Calea Moșilor (Chișinău, Rîșcani) was blacklisted.
