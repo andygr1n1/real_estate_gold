@@ -1,5 +1,10 @@
 # Changelog — filter rules
 
+## 2026-12-06 ~23:26 — manual Telegram post of commissioned Durlești white-variant listings
+
+- One-off post to Telegram channel «real estate investments», message **627**: 22 white-variant apartments in INST-commissioned Durlești buildings, at Andrew's request. List and sources: listings/manual-durlesti-white-commissioned-20261206.md.
+- This records what was published (commissioned buildings only). It is not itself a FILTERS.md edit. The same evening, Durlești was added to allowed white-variant zones (R-WHITE-LOC-DURLESTI, commit f2e1264, 23:20). Some posted units are outside the usual price/area/floor band and are logged so morning runs will not repeat them.
+
 ## 2026-12-06 23:20 — Durlești added to white-variant allowed zones (R-WHITE-LOC-DURLESTI)
 
 **Owner rule change 2026-12-06 23:20 Europe/Chisinau (from Andrew):** «Дурдешты должны попадать обнови сетки также».
